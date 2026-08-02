@@ -198,6 +198,7 @@ def rescale_intensity(
     return cast(ImageRgb, img)
 
 
+graph1 = fl.FunctionsGraph()
 
 
 graph1.add_function(load_mrc_volume)

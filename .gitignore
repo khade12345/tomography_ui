@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+#other
+.vscode
+.python
+.DS_Store
+
+
+test2.py
+test3-floatgui.py
+test4.py
+test5-implot.py
