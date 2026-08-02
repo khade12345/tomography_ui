@@ -198,12 +198,13 @@ def rescale_intensity(
     return cast(ImageRgb, img)
 
 
-graph1 = fl.FunctionsGraph()
+
 
 graph1.add_function(load_mrc_volume)
 graph1.add_function(extract_slice)
 graph1.add_link(load_mrc_volume, extract_slice)
 graph1.add_function(normalize_array)
+graph1.add_function(display_image)
 graph1.add_link(extract_slice, normalize_array)
 
 graph1.add_function(low_pass_filter)

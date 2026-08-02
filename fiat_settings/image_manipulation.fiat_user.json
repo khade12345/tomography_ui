@@ -5,16 +5,13 @@
                 "image_path": {
                     "name": "image_path",
                     "data": {
-                        "type": "Primitive",
-                        "value": "/Users/lumartin/Documents/stem.png"
+                        "type": "Unspecified"
                     }
                 },
                 "image_type": {
                     "name": "image_type",
                     "data": {
-                        "type": "Enum",
-                        "value_name": "MRC",
-                        "class": "Image_type"
+                        "type": "Unspecified"
                     }
                 }
             },
@@ -22,15 +19,13 @@
                 "low_threshold": {
                     "name": "low_threshold",
                     "data": {
-                        "type": "Primitive",
-                        "value": 3
+                        "type": "Unspecified"
                     }
                 },
                 "high_threshold": {
                     "name": "high_threshold",
                     "data": {
-                        "type": "Primitive",
-                        "value": 28
+                        "type": "Unspecified"
                     }
                 }
             },
@@ -48,15 +43,14 @@
                     "name": "axis",
                     "data": {
                         "type": "Enum",
-                        "value_name": "Z",
+                        "value_name": "X",
                         "class": "Axis"
                     }
                 },
                 "index": {
                     "name": "index",
                     "data": {
-                        "type": "Primitive",
-                        "value": 414
+                        "type": "Unspecified"
                     }
                 }
             },
@@ -73,8 +67,7 @@
                 "kernel_size": {
                     "name": "kernel_size",
                     "data": {
-                        "type": "Primitive",
-                        "value": 11
+                        "type": "Unspecified"
                     }
                 }
             },
@@ -82,15 +75,13 @@
                 "alpha": {
                     "name": "alpha",
                     "data": {
-                        "type": "Primitive",
-                        "value": 2.0999999046325684
+                        "type": "Unspecified"
                     }
                 },
                 "beta": {
                     "name": "beta",
                     "data": {
-                        "type": "Primitive",
-                        "value": -102
+                        "type": "Unspecified"
                     }
                 }
             },
@@ -98,15 +89,13 @@
                 "low": {
                     "name": "low",
                     "data": {
-                        "type": "Primitive",
-                        "value": 150
+                        "type": "Unspecified"
                     }
                 },
                 "high": {
                     "name": "high",
                     "data": {
-                        "type": "Primitive",
-                        "value": 199
+                        "type": "Unspecified"
                     }
                 }
             }
@@ -167,7 +156,7 @@
                                     "DrawValuesOnZoomedPixels": true,
                                     "HighlightWatchedPixels": true,
                                     "ImageDisplaySize": {
-                                        "height": 276,
+                                        "height": 0,
                                         "width": 200
                                     },
                                     "PanWithMouse": true,
@@ -185,12 +174,12 @@
                                     "WatchedPixels": [],
                                     "ZoomKey": "z",
                                     "ZoomPanMatrix": {
-                                        "00": 0.12357417213780861,
+                                        "00": 1.0,
                                         "01": 0.0,
-                                        "02": 33.91559689338061,
+                                        "02": 0.0,
                                         "10": 0.0,
-                                        "11": 0.12357417213780861,
-                                        "12": 41.98626312110787,
+                                        "11": 1.0,
+                                        "12": 0.0,
                                         "20": 0.0,
                                         "21": 0.0,
                                         "22": 1.0
@@ -242,7 +231,7 @@
                                 "DrawValuesOnZoomedPixels": true,
                                 "HighlightWatchedPixels": true,
                                 "ImageDisplaySize": {
-                                    "height": 276,
+                                    "height": 0,
                                     "width": 200
                                 },
                                 "PanWithMouse": true,
@@ -260,12 +249,12 @@
                                 "WatchedPixels": [],
                                 "ZoomKey": "z",
                                 "ZoomPanMatrix": {
-                                    "00": 0.12357417213780861,
+                                    "00": 1.0,
                                     "01": 0.0,
-                                    "02": 33.91559689338061,
+                                    "02": 0.0,
                                     "10": 0.0,
-                                    "11": 0.12357417213780861,
-                                    "12": 41.98626312110787,
+                                    "11": 1.0,
+                                    "12": 0.0,
                                     "20": 0.0,
                                     "21": 0.0,
                                     "22": 1.0
@@ -382,14 +371,14 @@
                                             "UseStatsMax": false,
                                             "UseStatsMin": false
                                         },
-                                        "ColormapScaleMax": 97.07073228362127,
-                                        "ColormapScaleMin": -71.10178678250092,
+                                        "ColormapScaleMax": 1.0,
+                                        "ColormapScaleMin": 0.0,
                                         "internal_ColormapHovered": ""
                                     },
                                     "DrawValuesOnZoomedPixels": true,
                                     "HighlightWatchedPixels": true,
                                     "ImageDisplaySize": {
-                                        "height": 276,
+                                        "height": 0,
                                         "width": 200
                                     },
                                     "PanWithMouse": true,
@@ -407,12 +396,12 @@
                                     "WatchedPixels": [],
                                     "ZoomKey": "z",
                                     "ZoomPanMatrix": {
-                                        "00": 0.12357417213780861,
+                                        "00": 1.0,
                                         "01": 0.0,
-                                        "02": 33.91559689338061,
+                                        "02": 0.0,
                                         "10": 0.0,
-                                        "11": 0.12357417213780861,
-                                        "12": 41.98626312110787,
+                                        "11": 1.0,
+                                        "12": 0.0,
                                         "20": 0.0,
                                         "21": 0.0,
                                         "22": 1.0
@@ -512,14 +501,14 @@
                                         "UseStatsMax": false,
                                         "UseStatsMin": false
                                     },
-                                    "ColormapScaleMax": 97.07073228362127,
-                                    "ColormapScaleMin": -71.10178678250092,
+                                    "ColormapScaleMax": 1.0,
+                                    "ColormapScaleMin": 0.0,
                                     "internal_ColormapHovered": ""
                                 },
                                 "DrawValuesOnZoomedPixels": true,
                                 "HighlightWatchedPixels": true,
                                 "ImageDisplaySize": {
-                                    "height": 276,
+                                    "height": 0,
                                     "width": 200
                                 },
                                 "PanWithMouse": true,
@@ -537,12 +526,12 @@
                                 "WatchedPixels": [],
                                 "ZoomKey": "z",
                                 "ZoomPanMatrix": {
-                                    "00": 0.12357417213780861,
+                                    "00": 1.0,
                                     "01": 0.0,
-                                    "02": 33.91559689338061,
+                                    "02": 0.0,
                                     "10": 0.0,
-                                    "11": 0.12357417213780861,
-                                    "12": 41.98626312110787,
+                                    "11": 1.0,
+                                    "12": 0.0,
                                     "20": 0.0,
                                     "21": 0.0,
                                     "22": 1.0
@@ -737,8 +726,8 @@
                                     "DrawValuesOnZoomedPixels": true,
                                     "HighlightWatchedPixels": true,
                                     "ImageDisplaySize": {
-                                        "height": 349,
-                                        "width": 349
+                                        "height": 88,
+                                        "width": 200
                                     },
                                     "PanWithMouse": true,
                                     "RefreshImage": false,
@@ -755,12 +744,12 @@
                                     "WatchedPixels": [],
                                     "ZoomKey": "z",
                                     "ZoomPanMatrix": {
-                                        "00": 0.21563693038047602,
+                                        "00": 0.15267175572519084,
                                         "01": 0.0,
-                                        "02": 59.18271657894917,
+                                        "02": 0.0,
                                         "10": 0.0,
-                                        "11": 0.21563693038047602,
-                                        "12": 6.95602914633323,
+                                        "11": 0.15267175572519084,
+                                        "12": 0.0,
                                         "20": 0.0,
                                         "21": 0.0,
                                         "22": 1.0
@@ -808,8 +797,8 @@
                                 "DrawValuesOnZoomedPixels": true,
                                 "HighlightWatchedPixels": true,
                                 "ImageDisplaySize": {
-                                    "height": 349,
-                                    "width": 349
+                                    "height": 88,
+                                    "width": 200
                                 },
                                 "PanWithMouse": true,
                                 "RefreshImage": false,
@@ -826,12 +815,12 @@
                                 "WatchedPixels": [],
                                 "ZoomKey": "z",
                                 "ZoomPanMatrix": {
-                                    "00": 0.21563693038047602,
+                                    "00": 0.15267175572519084,
                                     "01": 0.0,
-                                    "02": 59.18271657894917,
+                                    "02": 0.0,
                                     "10": 0.0,
-                                    "11": 0.21563693038047602,
-                                    "12": 6.95602914633323,
+                                    "11": 0.15267175572519084,
+                                    "12": 0.0,
                                     "20": 0.0,
                                     "21": 0.0,
                                     "22": 1.0
@@ -1110,8 +1099,8 @@
                                     "DrawValuesOnZoomedPixels": true,
                                     "HighlightWatchedPixels": true,
                                     "ImageDisplaySize": {
-                                        "height": 323,
-                                        "width": 323
+                                        "height": 88,
+                                        "width": 200
                                     },
                                     "PanWithMouse": true,
                                     "RefreshImage": false,
@@ -1128,12 +1117,12 @@
                                     "WatchedPixels": [],
                                     "ZoomKey": "z",
                                     "ZoomPanMatrix": {
-                                        "00": 0.19957228800256088,
+                                        "00": 0.15267175572519084,
                                         "01": 0.0,
-                                        "02": 54.773688982809674,
+                                        "02": -2.914335439641036e-15,
                                         "10": 0.0,
-                                        "11": 0.19957228800256088,
-                                        "12": 6.437814940589196,
+                                        "11": 0.15267175572519084,
+                                        "12": 4.533693183383416e-16,
                                         "20": 0.0,
                                         "21": 0.0,
                                         "22": 1.0
@@ -1236,8 +1225,8 @@
                                 "DrawValuesOnZoomedPixels": true,
                                 "HighlightWatchedPixels": true,
                                 "ImageDisplaySize": {
-                                    "height": 323,
-                                    "width": 323
+                                    "height": 88,
+                                    "width": 200
                                 },
                                 "PanWithMouse": true,
                                 "RefreshImage": false,
@@ -1254,12 +1243,12 @@
                                 "WatchedPixels": [],
                                 "ZoomKey": "z",
                                 "ZoomPanMatrix": {
-                                    "00": 0.19957228800256088,
+                                    "00": 0.15267175572519084,
                                     "01": 0.0,
-                                    "02": 54.773688982809674,
+                                    "02": -2.914335439641036e-15,
                                     "10": 0.0,
-                                    "11": 0.19957228800256088,
-                                    "12": 6.437814940589196,
+                                    "11": 0.15267175572519084,
+                                    "12": 4.533693183383416e-16,
                                     "20": 0.0,
                                     "21": 0.0,
                                     "22": 1.0
@@ -1383,8 +1372,8 @@
                                     "DrawValuesOnZoomedPixels": true,
                                     "HighlightWatchedPixels": true,
                                     "ImageDisplaySize": {
-                                        "height": 328,
-                                        "width": 328
+                                        "height": 88,
+                                        "width": 200
                                     },
                                     "PanWithMouse": true,
                                     "RefreshImage": false,
@@ -1401,12 +1390,12 @@
                                     "WatchedPixels": [],
                                     "ZoomKey": "z",
                                     "ZoomPanMatrix": {
-                                        "00": 0.20266164230600608,
+                                        "00": 0.15267175572519084,
                                         "01": 0.0,
-                                        "02": 55.62157890514422,
+                                        "02": -2.914335439641036e-15,
                                         "10": 0.0,
-                                        "11": 0.20266164230600608,
-                                        "12": 6.537471518616925,
+                                        "11": 0.15267175572519084,
+                                        "12": 4.533693183383416e-16,
                                         "20": 0.0,
                                         "21": 0.0,
                                         "22": 1.0
@@ -1513,8 +1502,8 @@
                                 "DrawValuesOnZoomedPixels": true,
                                 "HighlightWatchedPixels": true,
                                 "ImageDisplaySize": {
-                                    "height": 328,
-                                    "width": 328
+                                    "height": 88,
+                                    "width": 200
                                 },
                                 "PanWithMouse": true,
                                 "RefreshImage": false,
@@ -1531,12 +1520,12 @@
                                 "WatchedPixels": [],
                                 "ZoomKey": "z",
                                 "ZoomPanMatrix": {
-                                    "00": 0.20266164230600608,
+                                    "00": 0.15267175572519084,
                                     "01": 0.0,
-                                    "02": 55.62157890514422,
+                                    "02": -2.914335439641036e-15,
                                     "10": 0.0,
-                                    "11": 0.20266164230600608,
-                                    "12": 6.537471518616925,
+                                    "11": 0.15267175572519084,
+                                    "12": 4.533693183383416e-16,
                                     "20": 0.0,
                                     "21": 0.0,
                                     "22": 1.0
@@ -1660,8 +1649,8 @@
                                     "DrawValuesOnZoomedPixels": true,
                                     "HighlightWatchedPixels": true,
                                     "ImageDisplaySize": {
-                                        "height": 366,
-                                        "width": 366
+                                        "height": 88,
+                                        "width": 200
                                     },
                                     "PanWithMouse": true,
                                     "RefreshImage": false,
@@ -1678,12 +1667,12 @@
                                     "WatchedPixels": [],
                                     "ZoomKey": "z",
                                     "ZoomPanMatrix": {
-                                        "00": 0.22614073501218973,
+                                        "00": 0.15267175572519084,
                                         "01": 0.0,
-                                        "02": 62.06554231488653,
+                                        "02": -2.914335439641036e-15,
                                         "10": 0.0,
-                                        "11": 0.22614073501218973,
-                                        "12": 7.294861511627412,
+                                        "11": 0.15267175572519084,
+                                        "12": 4.533693183383416e-16,
                                         "20": 0.0,
                                         "21": 0.0,
                                         "22": 1.0
@@ -1790,8 +1779,8 @@
                                 "DrawValuesOnZoomedPixels": true,
                                 "HighlightWatchedPixels": true,
                                 "ImageDisplaySize": {
-                                    "height": 366,
-                                    "width": 366
+                                    "height": 88,
+                                    "width": 200
                                 },
                                 "PanWithMouse": true,
                                 "RefreshImage": false,
@@ -1808,12 +1797,12 @@
                                 "WatchedPixels": [],
                                 "ZoomKey": "z",
                                 "ZoomPanMatrix": {
-                                    "00": 0.22614073501218973,
+                                    "00": 0.15267175572519084,
                                     "01": 0.0,
-                                    "02": 62.06554231488653,
+                                    "02": -2.914335439641036e-15,
                                     "10": 0.0,
-                                    "11": 0.22614073501218973,
-                                    "12": 7.294861511627412,
+                                    "11": 0.15267175572519084,
+                                    "12": 4.533693183383416e-16,
                                     "20": 0.0,
                                     "21": 0.0,
                                     "22": 1.0
