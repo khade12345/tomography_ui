@@ -1,0 +1,12 @@
+[project]
+name = "node-interface"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fiatlight>=0.7.2",
+    "imgui-bundle>=1.92.801",
+    "mrcfile>=1.5.4",
+    "opencv-python>=5.0.0.93",
+]
